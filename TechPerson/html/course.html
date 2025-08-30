@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">TechPerson <span>IT</span></div>
+        <nav>
+            <a href="index.html">Башкы бет</a>
+            <a href="course.html">Курстар</a>
+            <a href="login.html" class="btn">Кируу</a>
+        </nav>
+    </header>
+
+    <!-- Курс болуму -->
+    <main class="course-container">
+        <div class="course-header">
+            <h1>💻 HTML негиздери</h1>
+            <p>Бул курс веб-дуйного кируу учун алгачкы кадам. HTMLдин негизги тегдерин жана стуруктураны уйроносуз</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-box">
+            <span>Прогресс:</span>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <span id="progress-percent">0%</span>
+        </div>
+
+
+        <!-- Сабактар тизмеси -->
+        <section class="lessons">
+            <h2>📚 Сабактар</h2>
+            <ul id="lessons">
+                <li><input type="checkbox" class="lesson">1. HTML деген эмне?</li>
+                <li><input type="checkbox" class="lesson">2. Тегдер жана стуруктура</li>
+                <li><input type="checkbox" class="lesson">3. Жонокой веб-баракча тузуу</li>
+                <li><input type="checkbox" class="lesson">4. Сурот жана шилтемелер</li>
+                <li><input type="checkbox" class="lesson">5. Таблицалар жана формалар</li>
+            </ul>
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>2025 TechPerson IT | Баардык укуктардан корголгон</p>
+    </footer>
+
+    <script src="../js/app.js" defer></script>
+</body>
+</html>
